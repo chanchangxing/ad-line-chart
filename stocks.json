@@ -3,72 +3,72 @@
     {
       "code": "002050",
       "name": "三花智控",
-      "updated_at": "2026-12-07 17:02",
-      "current": 31.92,
-      "change": -0.51,
-      "change_pct": -1.57,
-      "open": 32.0,
-      "prev_close": 32.43,
-      "high": 33.48,
-      "low": 31.59,
-      "bid": 31.92,
-      "ask": 31.93,
-      "volume": "56万",
-      "amount": "18万",
-      "rsi": 44.0,
+      "updated_at": "2026-12-08 17:02",
+      "current": 32.87,
+      "change": 0.95,
+      "change_pct": 2.98,
+      "open": 31.9,
+      "prev_close": 31.92,
+      "high": 33.15,
+      "low": 31.43,
+      "bid": 32.87,
+      "ask": 32.88,
+      "volume": "52万",
+      "amount": "17万",
+      "rsi": 47.4,
       "macd": {
-        "dif": -0.191,
-        "dea": -0.126,
-        "macd": -0.131,
-        "signal": "死叉📉"
+        "dif": -0.224,
+        "dea": -0.145,
+        "macd": -0.158,
+        "signal": "空头📉"
       },
       "kdj": {
-        "k": 42.1,
-        "d": 50.9,
-        "j": 24.5
+        "k": 40.6,
+        "d": 47.5,
+        "j": 26.9
       },
       "bb": {
-        "upper": 36.75,
-        "mid": 33.67,
-        "lower": 30.59
+        "upper": 36.55,
+        "mid": 33.55,
+        "lower": 30.54
       },
       "mas": {
-        "ma5": 33.71,
-        "ma10": 33.56,
-        "ma20": 33.67,
-        "ma60": 34.04
+        "ma5": 33.24,
+        "ma10": 33.41,
+        "ma20": 33.55,
+        "ma60": 33.98
       },
-      "vol_ratio": 0.71,
+      "vol_ratio": 0.84,
       "rs": {
         "emoji": "📉",
         "rating": "弱势",
-        "excess": -5.9
+        "excess": -5.4
       },
       "trend": "弱势下跌 📉",
       "signal": {
-        "score": -1,
-        "signal": "中性观望",
-        "emoji": "⚪",
+        "score": -3,
+        "signal": "偏空谨慎",
+        "emoji": "🔴",
         "reasons": [
           "MACD空头",
-          "均线多头"
+          "均线空头"
         ]
       }
     },
     {
       "code": "002517",
       "name": "恺英网络",
-      "updated_at": "2026-12-07 17:02",
-      "current": 14.5,
-      "change": 0.35,
-      "change_pct": 2.47,
-      "open": 14.0,
-      "prev_close": 14.15,
-      "high": 14.6,
-      "low": 14.0,
-      "bid": 14.49,
-      "ask": 14.5,
-      "volume": "33万",
+      "updated_at": "2026-12-08 17:02",
+      "current": 14.61,
+      "change": 0.11,
+      "change_pct": 0.76,
+      "open": 14.43,
+      "prev_close": 14.5,
+      "high": 14.71,
+      "low": 14.37,
+      "bid": 14.61,
+      "ask": 14.62,
+      "volume": "32万",
       "amount": "5万",
       "rsi": 47.4,
       "macd": {
@@ -97,7 +97,7 @@
       "rs": {
         "emoji": "📉",
         "rating": "弱势",
-        "excess": -11.7
+        "excess": -10.8
       },
       "trend": "强势上涨 📈",
       "signal": {
@@ -114,18 +114,18 @@
     {
       "code": "603399",
       "name": "永杉锂业",
-      "updated_at": "2026-12-07 17:02",
-      "current": 9.23,
-      "change": -0.19,
-      "change_pct": -2.02,
-      "open": 9.41,
-      "prev_close": 9.42,
-      "high": 9.54,
-      "low": 9.11,
-      "bid": 9.23,
-      "ask": 9.24,
-      "volume": "15万",
-      "amount": "1万",
+      "updated_at": "2026-12-08 17:02",
+      "current": 9.65,
+      "change": 0.42,
+      "change_pct": 4.55,
+      "open": 9.32,
+      "prev_close": 9.23,
+      "high": 9.66,
+      "low": 9.18,
+      "bid": 9.64,
+      "ask": 9.65,
+      "volume": "16万",
+      "amount": "2万",
       "rsi": 39.2,
       "macd": {
         "dif": -0.42,
@@ -153,7 +153,7 @@
       "rs": {
         "emoji": "📉",
         "rating": "弱势",
-        "excess": -11.2
+        "excess": -10.4
       },
       "trend": "强势上涨 📈",
       "signal": {
@@ -169,59 +169,60 @@
     {
       "code": "600361",
       "name": "创新新材",
-      "updated_at": "2026-12-07 17:02",
-      "current": 3.07,
-      "change": 0.03,
-      "change_pct": 0.99,
-      "open": 3.03,
-      "prev_close": 3.04,
-      "high": 3.09,
-      "low": 3.02,
-      "bid": 3.06,
-      "ask": 3.07,
-      "volume": "21万",
-      "amount": "6320",
-      "rsi": 37.6,
+      "updated_at": "2026-12-08 17:02",
+      "current": 3.14,
+      "change": 0.07,
+      "change_pct": 2.28,
+      "open": 3.07,
+      "prev_close": 3.07,
+      "high": 3.14,
+      "low": 3.05,
+      "bid": 3.13,
+      "ask": 3.14,
+      "volume": "30万",
+      "amount": "9207",
+      "rsi": 45.1,
       "macd": {
-        "dif": -0.076,
-        "dea": -0.078,
-        "macd": 0.003,
+        "dif": -0.069,
+        "dea": -0.076,
+        "macd": 0.015,
         "signal": "多头📈"
       },
       "kdj": {
-        "k": 47.1,
-        "d": 43.3,
-        "j": 54.6
+        "k": 61.2,
+        "d": 49.3,
+        "j": 85.1
       },
       "bb": {
-        "upper": 3.36,
-        "mid": 3.16,
-        "lower": 2.97
+        "upper": 3.32,
+        "mid": 3.15,
+        "lower": 2.98
       },
       "mas": {
         "ma5": 3.1,
-        "ma10": 3.08,
-        "ma20": 3.16,
-        "ma60": 3.36
+        "ma10": 3.09,
+        "ma20": 3.15,
+        "ma60": 3.35
       },
-      "vol_ratio": 0.62,
+      "vol_ratio": 1.02,
       "rs": {
-        "emoji": "📉",
-        "rating": "弱势",
-        "excess": -7.5
+        "emoji": "➡️",
+        "rating": "中性",
+        "excess": -4.9
       },
       "trend": "强势上涨 📈",
       "signal": {
-        "score": 3,
-        "signal": "强烈买入",
-        "emoji": "🟢",
+        "score": 2,
+        "signal": "偏多关注",
+        "emoji": "🟡",
         "reasons": [
           "MACD多头",
+          "KDJ超买",
           "均线多头"
         ]
       }
     }
   ],
-  "updated_at": "2026-12-07 17:02:41",
+  "updated_at": "2026-12-08 17:02:13",
   "count": 4
 }
