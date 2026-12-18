@@ -89,7 +89,7 @@ canvas { width: 100% !important; }
 <div class="container">
   <div class="header">
     <h1>📊 A/D Line × 上证指数 × 沪铝期货</h1>
-    <div class="sub">2026-03-23 ~ 2026-12-17 · A股涨跌比线 vs 大盘走势（含 MA150）+ 大宗商品铝</div>
+    <div class="sub">2026-03-23 ~ 2026-12-18 · A股涨跌比线 vs 大盘走势（含 MA150）+ 大宗商品铝</div>
   </div>
 
   <div class="stats" id="stats"></div>
@@ -125,7 +125,7 @@ canvas { width: 100% !important; }
 <script>
 const adData = [
   {
-    "date": "07-02",
+    "date": "07-03",
     "up": 0,
     "dn": 0,
     "flat": 0,
@@ -133,20 +133,12 @@ const adData = [
     "cum": 0
   },
   {
-    "date": "07-03",
-    "up": 0,
-    "dn": 1,
-    "flat": 0,
-    "diff": -1,
-    "cum": -1
-  },
-  {
     "date": "07-06",
     "up": 1,
-    "dn": 1,
+    "dn": 0,
     "flat": 0,
-    "diff": 0,
-    "cum": -1
+    "diff": 1,
+    "cum": 1
   },
   {
     "date": "07-07",
@@ -154,31 +146,31 @@ const adData = [
     "dn": 2,
     "flat": 0,
     "diff": -2,
-    "cum": -3
+    "cum": -1
   },
   {
     "date": "07-08",
-    "up": 3,
-    "dn": 9,
+    "up": 0,
+    "dn": 2,
     "flat": 0,
-    "diff": -6,
-    "cum": -9
+    "diff": -2,
+    "cum": -3
   },
   {
     "date": "07-09",
-    "up": 12,
-    "dn": 11,
+    "up": 8,
+    "dn": 5,
     "flat": 0,
-    "diff": 1,
-    "cum": -8
+    "diff": 3,
+    "cum": 0
   },
   {
     "date": "07-10",
-    "up": 15,
+    "up": 13,
     "dn": 10,
     "flat": 0,
-    "diff": 5,
-    "cum": -3
+    "diff": 3,
+    "cum": 3
   },
   {
     "date": "07-13",
@@ -186,71 +178,71 @@ const adData = [
     "dn": 22,
     "flat": 0,
     "diff": -19,
-    "cum": -22
+    "cum": -16
   },
   {
     "date": "07-14",
-    "up": 19,
+    "up": 17,
     "dn": 8,
     "flat": 0,
-    "diff": 11,
-    "cum": -11
+    "diff": 9,
+    "cum": -7
   },
   {
     "date": "07-15",
-    "up": 22,
-    "dn": 15,
+    "up": 15,
+    "dn": 13,
     "flat": 0,
-    "diff": 7,
-    "cum": -4
+    "diff": 2,
+    "cum": -5
   },
   {
     "date": "07-16",
-    "up": 23,
-    "dn": 28,
+    "up": 16,
+    "dn": 20,
     "flat": 1,
-    "diff": -5,
+    "diff": -4,
     "cum": -9
   },
   {
     "date": "07-17",
     "up": 4,
-    "dn": 53,
+    "dn": 47,
     "flat": 1,
-    "diff": -49,
-    "cum": -58
+    "diff": -43,
+    "cum": -52
   },
   {
     "date": "07-20",
-    "up": 20,
-    "dn": 42,
+    "up": 19,
+    "dn": 39,
     "flat": 1,
-    "diff": -22,
-    "cum": -80
+    "diff": -20,
+    "cum": -72
   },
   {
     "date": "07-21",
-    "up": 46,
-    "dn": 35,
-    "flat": 6,
+    "up": 35,
+    "dn": 24,
+    "flat": 5,
     "diff": 11,
-    "cum": -69
+    "cum": -61
   },
   {
     "date": "07-22",
-    "up": 799,
-    "dn": 1894,
-    "flat": 61,
-    "diff": -1095,
-    "cum": -1164
+    "up": 29,
+    "dn": 54,
+    "flat": 4,
+    "diff": -25,
+    "cum": -86
   },
   {
     "date": "07-23",
-    "up": 3991,
-    "dn": 1139,
-    "flat": 58,
-    "diff": 2852,
-    "cum": 1688
+    "up": 2104,
+    "dn": 663,
+    "flat": 31,
+    "diff": 1441,
+    "cum": 1355
   },
   {
     "date": "07-24",
@@ -258,7 +250,7 @@ const adData = [
     "dn": 4625,
     "flat": 30,
     "diff": -4091,
-    "cum": -2403
+    "cum": -2736
   },
   {
     "date": "07-27",
@@ -266,7 +258,7 @@ const adData = [
     "dn": 268,
     "flat": 40,
     "diff": 4608,
-    "cum": 2205
+    "cum": 1872
   },
   {
     "date": "07-28",
@@ -274,7 +266,7 @@ const adData = [
     "dn": 2669,
     "flat": 147,
     "diff": -300,
-    "cum": 1905
+    "cum": 1572
   },
   {
     "date": "07-29",
@@ -282,7 +274,7 @@ const adData = [
     "dn": 1171,
     "flat": 52,
     "diff": 2791,
-    "cum": 4696
+    "cum": 4363
   },
   {
     "date": "07-30",
@@ -290,7 +282,7 @@ const adData = [
     "dn": 3439,
     "flat": 114,
     "diff": -1809,
-    "cum": 2887
+    "cum": 2554
   },
   {
     "date": "07-31",
@@ -298,7 +290,7 @@ const adData = [
     "dn": 691,
     "flat": 107,
     "diff": 3698,
-    "cum": 6585
+    "cum": 6252
   },
   {
     "date": "08-03",
@@ -306,7 +298,7 @@ const adData = [
     "dn": 1275,
     "flat": 52,
     "diff": 2583,
-    "cum": 9168
+    "cum": 8835
   },
   {
     "date": "08-04",
@@ -314,7 +306,7 @@ const adData = [
     "dn": 1660,
     "flat": 127,
     "diff": 1740,
-    "cum": 10908
+    "cum": 10575
   },
   {
     "date": "08-05",
@@ -322,7 +314,7 @@ const adData = [
     "dn": 1596,
     "flat": 172,
     "diff": 1825,
-    "cum": 12733
+    "cum": 12400
   },
   {
     "date": "08-06",
@@ -330,7 +322,7 @@ const adData = [
     "dn": 2408,
     "flat": 145,
     "diff": 229,
-    "cum": 12962
+    "cum": 12629
   },
   {
     "date": "08-07",
@@ -338,7 +330,7 @@ const adData = [
     "dn": 2393,
     "flat": 131,
     "diff": 275,
-    "cum": 13237
+    "cum": 12904
   },
   {
     "date": "08-10",
@@ -346,7 +338,7 @@ const adData = [
     "dn": 1246,
     "flat": 74,
     "diff": 2628,
-    "cum": 15865
+    "cum": 15532
   },
   {
     "date": "08-11",
@@ -354,7 +346,7 @@ const adData = [
     "dn": 3504,
     "flat": 139,
     "diff": -1952,
-    "cum": 13913
+    "cum": 13580
   },
   {
     "date": "08-12",
@@ -362,7 +354,7 @@ const adData = [
     "dn": 1212,
     "flat": 126,
     "diff": 2646,
-    "cum": 16559
+    "cum": 16226
   },
   {
     "date": "08-13",
@@ -370,7 +362,7 @@ const adData = [
     "dn": 4038,
     "flat": 79,
     "diff": -2960,
-    "cum": 13599
+    "cum": 13266
   },
   {
     "date": "08-14",
@@ -378,7 +370,7 @@ const adData = [
     "dn": 2713,
     "flat": 162,
     "diff": -391,
-    "cum": 13208
+    "cum": 12875
   },
   {
     "date": "08-17",
@@ -386,7 +378,7 @@ const adData = [
     "dn": 995,
     "flat": 136,
     "diff": 3069,
-    "cum": 16277
+    "cum": 15944
   },
   {
     "date": "08-18",
@@ -394,7 +386,7 @@ const adData = [
     "dn": 3235,
     "flat": 121,
     "diff": -1397,
-    "cum": 14880
+    "cum": 14547
   },
   {
     "date": "08-19",
@@ -402,7 +394,7 @@ const adData = [
     "dn": 4754,
     "flat": 23,
     "diff": -4336,
-    "cum": 10544
+    "cum": 10211
   },
   {
     "date": "08-20",
@@ -410,7 +402,7 @@ const adData = [
     "dn": 1200,
     "flat": 83,
     "diff": 2712,
-    "cum": 13256
+    "cum": 12923
   },
   {
     "date": "08-21",
@@ -418,7 +410,7 @@ const adData = [
     "dn": 2623,
     "flat": 169,
     "diff": -219,
-    "cum": 13037
+    "cum": 12704
   },
   {
     "date": "08-24",
@@ -426,7 +418,7 @@ const adData = [
     "dn": 3703,
     "flat": 118,
     "diff": -2328,
-    "cum": 10709
+    "cum": 10376
   },
   {
     "date": "08-25",
@@ -434,7 +426,7 @@ const adData = [
     "dn": 1172,
     "flat": 63,
     "diff": 2791,
-    "cum": 13500
+    "cum": 13167
   },
   {
     "date": "08-26",
@@ -442,7 +434,7 @@ const adData = [
     "dn": 2307,
     "flat": 138,
     "diff": 448,
-    "cum": 13948
+    "cum": 13615
   },
   {
     "date": "08-27",
@@ -450,7 +442,7 @@ const adData = [
     "dn": 1819,
     "flat": 197,
     "diff": 1366,
-    "cum": 15314
+    "cum": 14981
   },
   {
     "date": "08-28",
@@ -458,7 +450,7 @@ const adData = [
     "dn": 2264,
     "flat": 141,
     "diff": 530,
-    "cum": 15844
+    "cum": 15511
   },
   {
     "date": "08-31",
@@ -466,7 +458,7 @@ const adData = [
     "dn": 2067,
     "flat": 134,
     "diff": 929,
-    "cum": 16773
+    "cum": 16440
   },
   {
     "date": "09-01",
@@ -474,7 +466,7 @@ const adData = [
     "dn": 1994,
     "flat": 116,
     "diff": 1094,
-    "cum": 17867
+    "cum": 17534
   },
   {
     "date": "09-02",
@@ -482,7 +474,7 @@ const adData = [
     "dn": 3853,
     "flat": 102,
     "diff": -2608,
-    "cum": 15259
+    "cum": 14926
   },
   {
     "date": "09-03",
@@ -490,7 +482,7 @@ const adData = [
     "dn": 3272,
     "flat": 127,
     "diff": -1469,
-    "cum": 13790
+    "cum": 13457
   },
   {
     "date": "09-04",
@@ -498,7 +490,7 @@ const adData = [
     "dn": 2772,
     "flat": 183,
     "diff": -525,
-    "cum": 13265
+    "cum": 12932
   },
   {
     "date": "09-07",
@@ -506,7 +498,7 @@ const adData = [
     "dn": 1984,
     "flat": 180,
     "diff": 1052,
-    "cum": 14317
+    "cum": 13984
   },
   {
     "date": "09-08",
@@ -514,7 +506,7 @@ const adData = [
     "dn": 1854,
     "flat": 90,
     "diff": 1403,
-    "cum": 15720
+    "cum": 15387
   },
   {
     "date": "09-09",
@@ -522,7 +514,7 @@ const adData = [
     "dn": 3364,
     "flat": 109,
     "diff": -1636,
-    "cum": 14084
+    "cum": 13751
   },
   {
     "date": "09-10",
@@ -530,7 +522,7 @@ const adData = [
     "dn": 4189,
     "flat": 82,
     "diff": -3260,
-    "cum": 10824
+    "cum": 10491
   },
   {
     "date": "09-11",
@@ -538,7 +530,7 @@ const adData = [
     "dn": 4562,
     "flat": 35,
     "diff": -3958,
-    "cum": 6866
+    "cum": 6533
   },
   {
     "date": "09-14",
@@ -546,7 +538,7 @@ const adData = [
     "dn": 2078,
     "flat": 185,
     "diff": 859,
-    "cum": 7725
+    "cum": 7392
   },
   {
     "date": "09-15",
@@ -554,7 +546,7 @@ const adData = [
     "dn": 4101,
     "flat": 47,
     "diff": -3048,
-    "cum": 4677
+    "cum": 4344
   },
   {
     "date": "09-16",
@@ -562,7 +554,7 @@ const adData = [
     "dn": 1133,
     "flat": 184,
     "diff": 2753,
-    "cum": 7430
+    "cum": 7097
   },
   {
     "date": "09-17",
@@ -570,7 +562,7 @@ const adData = [
     "dn": 2555,
     "flat": 147,
     "diff": -53,
-    "cum": 7377
+    "cum": 7044
   },
   {
     "date": "09-18",
@@ -578,7 +570,7 @@ const adData = [
     "dn": 1109,
     "flat": 162,
     "diff": 2827,
-    "cum": 10204
+    "cum": 9871
   },
   {
     "date": "09-21",
@@ -586,7 +578,7 @@ const adData = [
     "dn": 914,
     "flat": 79,
     "diff": 3298,
-    "cum": 13502
+    "cum": 13169
   },
   {
     "date": "09-22",
@@ -594,7 +586,7 @@ const adData = [
     "dn": 2781,
     "flat": 142,
     "diff": -498,
-    "cum": 13004
+    "cum": 12671
   },
   {
     "date": "09-23",
@@ -602,7 +594,7 @@ const adData = [
     "dn": 3364,
     "flat": 87,
     "diff": -1608,
-    "cum": 11396
+    "cum": 11063
   },
   {
     "date": "09-24",
@@ -610,7 +602,7 @@ const adData = [
     "dn": 4000,
     "flat": 124,
     "diff": -2917,
-    "cum": 8479
+    "cum": 8146
   },
   {
     "date": "09-28",
@@ -618,7 +610,7 @@ const adData = [
     "dn": 4243,
     "flat": 103,
     "diff": -3382,
-    "cum": 5097
+    "cum": 4764
   },
   {
     "date": "09-29",
@@ -626,7 +618,7 @@ const adData = [
     "dn": 1808,
     "flat": 140,
     "diff": 1449,
-    "cum": 6546
+    "cum": 6213
   },
   {
     "date": "09-30",
@@ -634,7 +626,7 @@ const adData = [
     "dn": 2708,
     "flat": 153,
     "diff": -363,
-    "cum": 6183
+    "cum": 5850
   },
   {
     "date": "10-08",
@@ -642,7 +634,7 @@ const adData = [
     "dn": 3465,
     "flat": 109,
     "diff": -1833,
-    "cum": 4350
+    "cum": 4017
   },
   {
     "date": "10-09",
@@ -650,7 +642,7 @@ const adData = [
     "dn": 2104,
     "flat": 113,
     "diff": 885,
-    "cum": 5235
+    "cum": 4902
   },
   {
     "date": "10-12",
@@ -658,7 +650,7 @@ const adData = [
     "dn": 4033,
     "flat": 65,
     "diff": -2924,
-    "cum": 2311
+    "cum": 1978
   },
   {
     "date": "10-13",
@@ -666,7 +658,7 @@ const adData = [
     "dn": 2264,
     "flat": 154,
     "diff": 525,
-    "cum": 2836
+    "cum": 2503
   },
   {
     "date": "10-14",
@@ -674,7 +666,7 @@ const adData = [
     "dn": 4213,
     "flat": 83,
     "diff": -3299,
-    "cum": -463
+    "cum": -796
   },
   {
     "date": "10-15",
@@ -682,7 +674,7 @@ const adData = [
     "dn": 4788,
     "flat": 25,
     "diff": -4389,
-    "cum": -4852
+    "cum": -5185
   },
   {
     "date": "10-16",
@@ -690,7 +682,7 @@ const adData = [
     "dn": 2022,
     "flat": 131,
     "diff": 1038,
-    "cum": -3814
+    "cum": -4147
   },
   {
     "date": "10-19",
@@ -698,7 +690,7 @@ const adData = [
     "dn": 2861,
     "flat": 150,
     "diff": -662,
-    "cum": -4476
+    "cum": -4809
   },
   {
     "date": "10-20",
@@ -706,7 +698,7 @@ const adData = [
     "dn": 1657,
     "flat": 122,
     "diff": 1775,
-    "cum": -2701
+    "cum": -3034
   },
   {
     "date": "10-21",
@@ -714,7 +706,7 @@ const adData = [
     "dn": 3054,
     "flat": 219,
     "diff": -1113,
-    "cum": -3814
+    "cum": -4147
   },
   {
     "date": "10-22",
@@ -722,7 +714,7 @@ const adData = [
     "dn": 4736,
     "flat": 31,
     "diff": -4289,
-    "cum": -8103
+    "cum": -8436
   },
   {
     "date": "10-23",
@@ -730,7 +722,7 @@ const adData = [
     "dn": 884,
     "flat": 135,
     "diff": 3313,
-    "cum": -4790
+    "cum": -5123
   },
   {
     "date": "10-26",
@@ -738,7 +730,7 @@ const adData = [
     "dn": 2988,
     "flat": 144,
     "diff": -907,
-    "cum": -5697
+    "cum": -6030
   },
   {
     "date": "10-27",
@@ -746,7 +738,7 @@ const adData = [
     "dn": 4600,
     "flat": 40,
     "diff": -4026,
-    "cum": -9723
+    "cum": -10056
   },
   {
     "date": "10-28",
@@ -754,7 +746,7 @@ const adData = [
     "dn": 1174,
     "flat": 169,
     "diff": 2697,
-    "cum": -7026
+    "cum": -7359
   },
   {
     "date": "10-29",
@@ -762,7 +754,7 @@ const adData = [
     "dn": 4399,
     "flat": 60,
     "diff": -3643,
-    "cum": -10669
+    "cum": -11002
   },
   {
     "date": "10-30",
@@ -770,7 +762,7 @@ const adData = [
     "dn": 4289,
     "flat": 72,
     "diff": -3435,
-    "cum": -14104
+    "cum": -14437
   },
   {
     "date": "11-02",
@@ -778,7 +770,7 @@ const adData = [
     "dn": 765,
     "flat": 68,
     "diff": 3616,
-    "cum": -10488
+    "cum": -10821
   },
   {
     "date": "11-03",
@@ -786,7 +778,7 @@ const adData = [
     "dn": 3044,
     "flat": 148,
     "diff": -1022,
-    "cum": -11510
+    "cum": -11843
   },
   {
     "date": "11-04",
@@ -794,7 +786,7 @@ const adData = [
     "dn": 762,
     "flat": 122,
     "diff": 3569,
-    "cum": -7941
+    "cum": -8274
   },
   {
     "date": "11-05",
@@ -802,7 +794,7 @@ const adData = [
     "dn": 604,
     "flat": 74,
     "diff": 3934,
-    "cum": -4007
+    "cum": -4340
   },
   {
     "date": "11-06",
@@ -810,7 +802,7 @@ const adData = [
     "dn": 4430,
     "flat": 71,
     "diff": -3715,
-    "cum": -7722
+    "cum": -8055
   },
   {
     "date": "11-09",
@@ -818,7 +810,7 @@ const adData = [
     "dn": 3009,
     "flat": 165,
     "diff": -966,
-    "cum": -8688
+    "cum": -9021
   },
   {
     "date": "11-10",
@@ -826,7 +818,7 @@ const adData = [
     "dn": 1074,
     "flat": 140,
     "diff": 2927,
-    "cum": -5761
+    "cum": -6094
   },
   {
     "date": "11-11",
@@ -834,7 +826,7 @@ const adData = [
     "dn": 1646,
     "flat": 191,
     "diff": 1734,
-    "cum": -4027
+    "cum": -4360
   },
   {
     "date": "11-12",
@@ -842,7 +834,7 @@ const adData = [
     "dn": 4319,
     "flat": 60,
     "diff": -3481,
-    "cum": -7508
+    "cum": -7841
   },
   {
     "date": "11-13",
@@ -850,7 +842,7 @@ const adData = [
     "dn": 4415,
     "flat": 57,
     "diff": -3671,
-    "cum": -11179
+    "cum": -11512
   },
   {
     "date": "11-16",
@@ -858,7 +850,7 @@ const adData = [
     "dn": 4018,
     "flat": 89,
     "diff": -2910,
-    "cum": -14089
+    "cum": -14422
   },
   {
     "date": "11-17",
@@ -866,7 +858,7 @@ const adData = [
     "dn": 3882,
     "flat": 119,
     "diff": -2666,
-    "cum": -16755
+    "cum": -17088
   },
   {
     "date": "11-18",
@@ -874,7 +866,7 @@ const adData = [
     "dn": 3823,
     "flat": 117,
     "diff": -2546,
-    "cum": -19301
+    "cum": -19634
   },
   {
     "date": "11-19",
@@ -882,7 +874,7 @@ const adData = [
     "dn": 4531,
     "flat": 47,
     "diff": -3893,
-    "cum": -23194
+    "cum": -23527
   },
   {
     "date": "11-20",
@@ -890,7 +882,7 @@ const adData = [
     "dn": 4897,
     "flat": 22,
     "diff": -4600,
-    "cum": -27794
+    "cum": -28127
   },
   {
     "date": "11-23",
@@ -898,7 +890,7 @@ const adData = [
     "dn": 780,
     "flat": 127,
     "diff": 3525,
-    "cum": -24269
+    "cum": -24602
   },
   {
     "date": "11-24",
@@ -906,7 +898,7 @@ const adData = [
     "dn": 3263,
     "flat": 114,
     "diff": -1427,
-    "cum": -25696
+    "cum": -26029
   },
   {
     "date": "11-25",
@@ -914,7 +906,7 @@ const adData = [
     "dn": 4588,
     "flat": 61,
     "diff": -4021,
-    "cum": -29717
+    "cum": -30050
   },
   {
     "date": "11-26",
@@ -922,7 +914,7 @@ const adData = [
     "dn": 3372,
     "flat": 163,
     "diff": -1691,
-    "cum": -31408
+    "cum": -31741
   },
   {
     "date": "11-27",
@@ -930,7 +922,7 @@ const adData = [
     "dn": 181,
     "flat": 13,
     "diff": 4844,
-    "cum": -26564
+    "cum": -26897
   },
   {
     "date": "11-30",
@@ -938,7 +930,7 @@ const adData = [
     "dn": 522,
     "flat": 95,
     "diff": 4080,
-    "cum": -22484
+    "cum": -22817
   },
   {
     "date": "12-01",
@@ -946,7 +938,7 @@ const adData = [
     "dn": 3583,
     "flat": 135,
     "diff": -2085,
-    "cum": -24569
+    "cum": -24902
   },
   {
     "date": "12-02",
@@ -954,7 +946,7 @@ const adData = [
     "dn": 1539,
     "flat": 170,
     "diff": 1967,
-    "cum": -22602
+    "cum": -22935
   },
   {
     "date": "12-03",
@@ -962,7 +954,7 @@ const adData = [
     "dn": 1689,
     "flat": 160,
     "diff": 1679,
-    "cum": -20923
+    "cum": -21256
   },
   {
     "date": "12-04",
@@ -970,7 +962,7 @@ const adData = [
     "dn": 4748,
     "flat": 21,
     "diff": -4300,
-    "cum": -25223
+    "cum": -25556
   },
   {
     "date": "12-07",
@@ -978,7 +970,7 @@ const adData = [
     "dn": 3554,
     "flat": 132,
     "diff": -2020,
-    "cum": -27243
+    "cum": -27576
   },
   {
     "date": "12-08",
@@ -986,7 +978,7 @@ const adData = [
     "dn": 306,
     "flat": 32,
     "diff": 4576,
-    "cum": -22667
+    "cum": -23000
   },
   {
     "date": "12-09",
@@ -994,7 +986,7 @@ const adData = [
     "dn": 4139,
     "flat": 89,
     "diff": -3146,
-    "cum": -25813
+    "cum": -26146
   },
   {
     "date": "12-10",
@@ -1002,7 +994,7 @@ const adData = [
     "dn": 747,
     "flat": 113,
     "diff": 3615,
-    "cum": -22198
+    "cum": -22531
   },
   {
     "date": "12-11",
@@ -1010,7 +1002,7 @@ const adData = [
     "dn": 2221,
     "flat": 162,
     "diff": 616,
-    "cum": -21582
+    "cum": -21915
   },
   {
     "date": "12-14",
@@ -1018,7 +1010,7 @@ const adData = [
     "dn": 1614,
     "flat": 155,
     "diff": 1835,
-    "cum": -19747
+    "cum": -20080
   },
   {
     "date": "12-15",
@@ -1026,7 +1018,7 @@ const adData = [
     "dn": 3030,
     "flat": 153,
     "diff": -996,
-    "cum": -20743
+    "cum": -21076
   },
   {
     "date": "12-16",
@@ -1034,15 +1026,23 @@ const adData = [
     "dn": 3699,
     "flat": 102,
     "diff": -2283,
-    "cum": -23026
+    "cum": -23359
   },
   {
     "date": "12-17",
-    "up": 1247,
-    "dn": 1158,
-    "flat": 113,
-    "diff": 89,
-    "cum": -22937
+    "up": 2551,
+    "dn": 2450,
+    "flat": 216,
+    "diff": 101,
+    "cum": -23258
+  },
+  {
+    "date": "12-18",
+    "up": 785,
+    "dn": 1573,
+    "flat": 114,
+    "diff": -788,
+    "cum": -24046
   }
 ];
 
@@ -2438,6 +2438,12 @@ const alFuturesData = {
     "open": 18985.0,
     "high": 19270.0,
     "low": 18805.0
+  },
+  "12-18": {
+    "close": 19025.0,
+    "open": 19270.0,
+    "high": 19400.0,
+    "low": 18915.0
   }
 };
 
@@ -3169,6 +3175,10 @@ const shIndexData = {
   "12-16": {
     "close": 3622.14,
     "ma150": 3869.64
+  },
+  "12-17": {
+    "close": 3616.04,
+    "ma150": 3865.65
   }
 };
 
